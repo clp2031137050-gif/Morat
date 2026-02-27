@@ -1,0 +1,108 @@
+:root{
+    --morat-black: #2b2b2b;   /* gris oscuro para texto */
+    --morat-blue: #1c2541;    /* azul noche estilo conciertos Morat */
+    --morat-red: #e2838a;     /* tono cálido tipo luces de escenario */
+    --morat-white: #f6eeee;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    color: #978794;
+    background-color:#f6eeee;
+  
+}
+
+.navbar{
+    background-color: var(--morat-blue);
+    color: var(--morat-black);
+}
+
+.navbar-brand img{
+    transition: transform 0.2s ease;
+}
+
+footer{
+    background-color: var(--morat-black);
+    color: var(--morat-red);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.bg-morat-red{
+    background-color: var(--morat-red);
+}
+.text-morat-black{
+    color: var(--morat-black);
+}
+
+.text-morat-blue{
+    color: var(--morat-blue);
+}
+
+.text-morat-red{
+    color: var(--morat-red);
+}
+
+.timeline-item{
+    border-left: 3px solid var(--morat-blue);
+    padding: 0 0 2rem 2rem;
+    position: relative;
+}
+
+.timeline-year{
+    font-weight: bold;
+    color: var(--morat-red)
+}
+
+.timeline-item::before{
+    content: '';
+    left: -5px;
+    top: 0;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: var(--morat-red);
+    position: absolute;
+}
+
+.navbar-brand:hover img{
+    transform: scale(1.1) rotate(5deg);
+}
+
+.nav-link{
+    color: var(--morat-red);
+    font-weight: 500;
+    position: relative;
+    padding: 5px 0;
+    transition: 0.25;
+
+}
+
+.nav-link::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--morat-red);
+    transition: all 0.2s ease;
+    transform: translateX(-50%);
+
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+    width: 100%;
+}
+.nav-link:hover,
+.nav-link.active{
+    color: #ffffff;
+
+}
+
+
+
+
+
+

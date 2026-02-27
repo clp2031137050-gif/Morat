@@ -1,0 +1,6 @@
+
+
+
+
+
+window.fansMorat = morat;
